@@ -1,0 +1,15 @@
+[submodule "repos/ml-for-beginners"]
+	path = repos/ml-for-beginners
+	url = https://github.com/microsoft/ml-for-beginners.git
+[submodule "repos/machine-learning-collection"]
+	path = repos/machine-learning-collection
+	url = https://github.com/microsoft/machine-learning-collection.git
+[submodule "repos/synapseml"]
+	path = repos/synapseml
+	url = https://github.com/microsoft/synapseml.git
+[submodule "repos/ml-fundamentals"]
+	path = repos/ml-fundamentals
+	url = https://github.com/microsoft/ml-fundamentals.git
+[submodule "repos/windows-machine-learning"]
+	path = repos/windows-machine-learning
+	url = https://github.com/microsoft/windows-machine-learning.git
