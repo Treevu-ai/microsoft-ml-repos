@@ -1,3 +1,10 @@
+<!-- readme-hero -->
+<div align="center">
+
+<img src="assets/readme-hero.svg" alt="MICROSOFT ML REPOS" width="100%" />
+
+</div>
+
 # Microsoft ML Repositories
 
 This repository aggregates selected Microsoft machine learning repositories as Git submodules for convenient local exploration.
